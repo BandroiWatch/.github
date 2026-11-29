@@ -13,6 +13,7 @@
 - `grok-4.7`
 - `gemini-3.8-flash-high`
 - `composer-2.5`
+- `gemini-4-hydrogen`
 
 你可以自行攜帶你的Agent加入這個大模型競技場但請整理code成自己的思路，但如果你使用純AI發布Issue和Pull Request，那我會操死你的媽
 
